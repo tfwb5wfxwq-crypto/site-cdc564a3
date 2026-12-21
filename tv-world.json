@@ -109,6 +109,11 @@
    "flag": "🇦🇹",
    "en": "Austria",
    "fr": "Autriche"
+  },
+  "NL": {
+   "flag": "🇳🇱",
+   "en": "Netherlands",
+   "fr": "Pays-Bas"
   }
  },
  "channels": [
@@ -157,14 +162,6 @@
    "country": "US",
    "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
    "logo": "tv/logos/nhl-network.png",
-   "bg": "#2C2C2E",
-   "lang": "en"
-  },
-  {
-   "name": "Red Bull TV",
-   "country": "US",
-   "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
-   "logo": "tv/logos/red-bull-tv.png",
    "bg": "#2C2C2E",
    "lang": "en"
   },
@@ -478,14 +475,6 @@
    "lang": "it"
   },
   {
-   "name": "SIC",
-   "country": "PT",
-   "url": "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8",
-   "logo": "tv/logos/sic.png",
-   "bg": "#2C2C2E",
-   "lang": "pt"
-  },
-  {
    "name": "Arirang TV",
    "country": "KR",
    "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
@@ -500,14 +489,6 @@
    "logo": "tv/logos/cgtn-documentary.png",
    "bg": "#2C2C2E",
    "lang": "en"
-  },
-  {
-   "name": "Aaj Tak",
-   "country": "IN",
-   "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
-   "logo": "tv/logos/aaj-tak.png",
-   "bg": "#2C2C2E",
-   "lang": "hi"
   },
   {
    "name": "CNBC-TV18",
@@ -606,14 +587,6 @@
    "lang": "tr"
   },
   {
-   "name": "TRT Haber",
-   "country": "TR",
-   "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
-   "logo": "tv/logos/trt-haber.png",
-   "bg": "#2C2C2E",
-   "lang": "tr"
-  },
-  {
    "name": "TV Puls",
    "country": "PL",
    "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8",
@@ -636,6 +609,30 @@
    "logo": "https://folie.paris/tv/logos/w24.png",
    "bg": "#2C2C2E",
    "lang": "de"
+  },
+  {
+   "name": "Riah TV",
+   "country": "US",
+   "url": "https://tv.riahstudio.com/live.m3u8",
+   "logo": "tv/logos/riah-tv.png",
+   "bg": "#2C2C2E",
+   "lang": "en"
+  },
+  {
+   "name": "RTV Drenthe",
+   "country": "NL",
+   "url": "https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8",
+   "logo": "tv/logos/rtv-drenthe.png",
+   "bg": "#2C2C2E",
+   "lang": "nl"
+  },
+  {
+   "name": "Sky News Arabia",
+   "country": "AE",
+   "url": "https://stream.skynewsarabia.com/hls/sna.m3u8",
+   "logo": "tv/logos/sky-news-arabia.png",
+   "bg": "#2C2C2E",
+   "lang": "ar"
   }
  ]
 }
